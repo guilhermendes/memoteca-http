@@ -1,16 +1,6 @@
 {
   "pensamentos": [
     {
-      "id": "2a56",
-      "conteudo": "Vc faz TI? Conserta meu celular!",
-      "autoria": "Grupo da família"
-    },
-    {
-      "id": "4c7d",
-      "conteudo": "Da vida reclama, mas sem ela não vive!",
-      "autoria": "Mestre Yoda"
-    },
-    {
       "id": "5b8a",
       "conteudo": "Na minha máquina funciona!",
       "autoria": "Dev"
@@ -56,14 +46,24 @@
       "autoria": "Grupo da família"
     },
     {
-      "id": "8b4c",
-      "conteudo": "A vingança nunca é plena... mata a alma e a envenena...",
-      "autoria": "Seu Madruga"
-    },
-    {
       "id": "4d2e",
       "conteudo": "Se eu for aí e achar, eu esfrego na sua cara!",
       "autoria": "Mãe"
+    },
+    {
+      "id": "c42a",
+      "conteudo": "Eu gosto de estudar          ",
+      "autoria": "Developer"
+    },
+    {
+      "id": "ef55",
+      "conteudo": "Tudo é possível naquele que acredita",
+      "autoria": "Autor desconhecido"
+    },
+    {
+      "id": "0393",
+      "conteudo": "Viva o agora já!",
+      "autoria": "autor desconhecido"
     }
   ]
 }
