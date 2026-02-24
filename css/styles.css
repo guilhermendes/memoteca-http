@@ -82,7 +82,7 @@ header .logo h1 {
 }
 
 footer {
-  padding: 32px 360px;
+  padding: 32px 0px;
   background: #041832;
   color: var(--Baby-blue, #dbe4ef);
   text-align: center;
